@@ -1,0 +1,12 @@
+{
+  "name": "butchers-recruiter-jobs-api",
+  "version": "1.0.0",
+  "description": "idibu → Webflow job board integration for The Butchers Recruiter",
+  "main": "api/jobs.js",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
